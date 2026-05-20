@@ -32,6 +32,7 @@ Landroid/graphics/pdf/PdfRenderer$Page;->mWidth:I,lo-prio,max-target-o
 Landroid/graphics/pdf/PdfRenderer$Page;->removePageAnnotation(I)V,public-api,sdk,system-api,test-api
 Landroid/graphics/pdf/PdfRenderer$Page;->removePageObject(I)V,public-api,sdk,system-api,test-api
 Landroid/graphics/pdf/PdfRenderer$Page;->render(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Matrix;I)V,public-api,sdk,system-api,test-api
+Landroid/graphics/pdf/PdfRenderer$Page;->render(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Matrix;IZ)V,sdk,system-api,test-api
 Landroid/graphics/pdf/PdfRenderer$Page;->render(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Matrix;Landroid/graphics/pdf/RenderParams;)V,public-api,sdk,system-api,test-api
 Landroid/graphics/pdf/PdfRenderer$Page;->searchText(Ljava/lang/String;)Ljava/util/List;,public-api,sdk,system-api,test-api
 Landroid/graphics/pdf/PdfRenderer$Page;->selectContent(Landroid/graphics/pdf/models/selection/SelectionBoundary;Landroid/graphics/pdf/models/selection/SelectionBoundary;)Landroid/graphics/pdf/models/selection/PageSelection;,public-api,sdk,system-api,test-api
@@ -695,6 +696,7 @@ Landroid/provider/MediaStore$Images$ImageColumns;->DESCRIPTION:Ljava/lang/String
 Landroid/provider/MediaStore$Images$ImageColumns;->EXPOSURE_TIME:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/provider/MediaStore$Images$ImageColumns;->F_NUMBER:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/provider/MediaStore$Images$ImageColumns;->GROUP_ID:Ljava/lang/String;,removed,unsupported
+Landroid/provider/MediaStore$Images$ImageColumns;->HAS_GAIN_MAP:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/provider/MediaStore$Images$ImageColumns;->ISO:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/provider/MediaStore$Images$ImageColumns;->IS_PRIVATE:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/provider/MediaStore$Images$ImageColumns;->LATITUDE:Ljava/lang/String;,public-api,sdk,system-api,test-api
@@ -1213,6 +1215,10 @@ Landroid/widget/photopicker/EmbeddedPhotoPickerSessionWrapper;->notifyPhotoPicke
 Landroid/widget/photopicker/EmbeddedPhotoPickerSessionWrapper;->notifyResized(II)V,public-api,sdk,system-api,test-api
 Landroid/widget/photopicker/EmbeddedPhotoPickerSessionWrapper;->notifyVisibilityChanged(Z)V,public-api,sdk,system-api,test-api
 Landroid/widget/photopicker/EmbeddedPhotoPickerSessionWrapper;->requestRevokeUriPermission(Ljava/util/List;)V,public-api,sdk,system-api,test-api
+Landroid/widget/photopicker/EmbeddedPhotoPickerUiCustomizationParams$1;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;,public-api,sdk,system-api,test-api
+Landroid/widget/photopicker/EmbeddedPhotoPickerUiCustomizationParams$1;->newArray(I)[Ljava/lang/Object;,public-api,sdk,system-api,test-api
+Landroid/widget/photopicker/EmbeddedPhotoPickerUiCustomizationParams;->describeContents()I,public-api,sdk,system-api,test-api
+Landroid/widget/photopicker/EmbeddedPhotoPickerUiCustomizationParams;->writeToParcel(Landroid/os/Parcel;I)V,public-api,sdk,system-api,test-api
 Landroid/widget/photopicker/IEmbeddedPhotoPicker$Default;->asBinder()Landroid/os/IBinder;,public-api,sdk,system-api,test-api
 Landroid/widget/photopicker/IEmbeddedPhotoPicker$Stub$Proxy;->asBinder()Landroid/os/IBinder;,public-api,sdk,system-api,test-api
 Landroid/widget/photopicker/IEmbeddedPhotoPicker$Stub;->asBinder()Landroid/os/IBinder;,public-api,sdk,system-api,test-api
